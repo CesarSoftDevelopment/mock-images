@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    data-dc-tpl="34" 
+    width="14" 
+    height="14" 
+    viewBox="0 0 24 24" 
+    fill="none" 
+    stroke="currentColor" 
+    stroke-width="2.4" 
+    stroke-linecap="round" 
+    stroke-linejoin="round" 
+    aria-hidden="true" 
+    style="flex: 0 0 auto;">
+    <circle data-dc-tpl="35" cx="12" cy="12" r="9"></circle>
+    <path data-dc-tpl="36" d="M8 12.5l3 3 5-6"></path>
+</svg>

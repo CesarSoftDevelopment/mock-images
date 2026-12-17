@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink" 
+    width="22" 
+    height="22" 
+    viewBox="43.75 771 22 22">
+    <defs/>
+    <g/>
+    <g/>
+    <g/>
+    <g/>
+    <g/>
+    <g/>
+    <g/>
+    <g id="ic1" mask="url(#mask-for-ic11)">
+        <g/>
+        <g/>
+        <g/>
+        <g/>
+        <g/>
+        <g/>
+        <g/>
+        <mask id="mask-for-ic11">
+            <rect width="22" height="22" x="43.75" y="771" fill="#ffffff"/>
+        </mask>
+        <g transform="matrix(0.916667 0 0 0.916667 43.75 771)">
+            <path d="M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M17 14v6 M14 17h6" 
+            color="#000000" 
+            fill="none" 
+            stroke="#000000" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" 
+            stroke-width="1.7px"/>
+        </g>
+    </g>
+</svg>

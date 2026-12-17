@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    data-dc-tpl="13" 
+    width="22" 
+    height="22" 
+    viewBox="0 0 24 24" 
+    fill="none" 
+    stroke="currentColor" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round" 
+    aria-hidden="true">
+    <path data-dc-tpl="14" d="M12 15V3"></path>
+    <path data-dc-tpl="15" d="M7 8l5-5 5 5"></path>
+    <path data-dc-tpl="16" d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"></path>
+</svg>
